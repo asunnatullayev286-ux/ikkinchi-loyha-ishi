@@ -1,0 +1,382 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Skranji", system-ui;
+}
+
+body {
+    margin: 0;
+    background: linear-gradient(#05450e7c, #05450d6a), url("./bg.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0px;
+}
+
+header .container h1 {
+    color: #fff;
+}
+
+.logo {
+    width: 60px;
+}
+
+.soat {
+    width: 40px;
+}
+
+.grid .container {
+    display: grid;
+    grid-template-columns: 3fr 9fr;
+    grid-template-rows: 600px;
+    gap: 30px;
+}
+
+.menu {
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+    padding: 20px;
+    color: white;
+}
+
+.menu-head {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.menu-title {
+    font-size: 20px;
+}
+
+.menu-date {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 20px 0px 20px;
+    color: white;
+}
+
+.date {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.circle-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.user {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.menu-item {
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    display: flex;
+    align-items: center;
+    padding: 10px 10px;
+    gap: 10px;
+    border-radius: 10px;
+    margin: 10px 0px;
+}
+.green {
+    background-color: green;
+}
+.menu-item:hover{
+    background-color: green;
+}
+.icon-con {
+    background-color: green;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8px;
+    border-radius: 10px;
+}
+
+.icon-con img {
+    width: 35px;
+}
+
+.asosiy {
+    border-radius: 15px;
+    overflow: scroll;
+    scrollbar-width: none;
+}
+
+.btns {
+    display: flex;
+    justify-content: space-around;
+    padding-top: 20px;
+}
+
+.btns button {
+    padding: 10px 60px;
+    border-radius: 15px;
+    border: none;
+    background-color: green;
+    color: #fff;
+}
+
+.card1 {
+    margin: 0;
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 25px;
+    color: #fff;
+    align-items: center;
+}
+
+.namoz-vaqtlari {
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    color: #fff;
+
+}
+
+.card2 {
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+    padding: 10px 15px;
+    width: 510px;
+    margin: 10px 0px;
+    color: #fff;
+
+
+}
+
+.sarlavha {
+    display: flex;
+    justify-content: space-between;
+}
+
+.sarlavha2 {
+    padding: 15px 15px;
+}
+
+.vaqtlar {
+    display: flex;
+    gap: 30px;
+}
+
+.saharlik-right {
+    display: flex;
+    color: #fff;
+
+    flex-direction: column;
+    gap: 15px;
+    justify-content: center;
+}
+
+.malumot {
+    display: flex;
+    gap: 20px;
+}
+
+.malumot2 {
+    display: flex;
+    gap: 20px;
+}
+
+.saharlik {
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+    padding: 10px 15px;
+    margin: 10px 0px;
+    display: flex;
+    justify-content: space-around;
+    width: 50%;
+    padding: 10px 25px;
+}
+
+.orovchi {
+    padding: 15px 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.btn-con {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.btn-con button {
+    background-color: transparent;
+    border: none;
+    color: #fff;
+
+}
+
+.list li {
+    font-size: 20px;
+
+}
+
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.card2 img {
+    width: 50px;
+}
+
+.card2 h2 {
+    margin: 15px 0px;
+
+}
+
+.card3 {
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+    padding: 10px 15px;
+    margin: 10px 0px;
+    width: 510px;
+    margin-left: 5px;
+    color: #fff;
+
+}
+
+.vaqt {
+    background-color: green;
+    width: max-content;
+    padding: 10px 50px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.card-con {
+    display: flex;
+}
+
+.duolar {
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+    padding: 10px 15px;
+    margin: 10px 0px;
+    width: 50%;
+    padding: 10px 25px;
+}
+
+.duolar p {
+    font-size: 12px;
+    color: #fff;
+
+}
+
+.modal-con {
+    position: fixed;
+    top: 0;
+    position: absolute;
+    z-index: 111;
+    width: 100%;
+    left: 0;
+    height: 100%;
+    background-color: #0000009a;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal {
+    position: relative;
+    width: 1200px;
+    padding: 50px;
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: green;
+    color: #fff;
+    border-radius: 10px;
+    overflow-y: scroll;
+    scrollbar-width: none;
+}
+
+.know-time {
+    font-size: 150px;
+    font-family: Arial, Helvetica, sans-serif;
+    transform: translateX(120px);
+}
+
+.grid {
+    margin: 0 auto;
+    row-gap: 40px;
+    column-gap: 20px;
+}
+
+.modal-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    row-gap: 40px;
+    column-gap: 20px;
+
+}
+
+.exit {
+    position: absolute;
+    right: 20px;
+    font-size: 35px;
+    cursor: pointer;
+    transform: rotate(45deg);
+    top: 20px;
+}
+
+.duolar h4 {
+    color: yellow;
+}
+
+.href {
+    text-decoration: none;
+    color: #fff;
+}

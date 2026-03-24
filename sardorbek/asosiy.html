@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barakali Ramazon</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Skranji:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <img class="logo" src="./oy.png" alt="">
+            <h1>Barakali Ramazon</h1>
+            <img id="clock-img" src="./time 1.svg" alt="">
+        </div>
+    </header>
+    <main>
+        <section class="grid">
+            <div class="container">
+                <div class="menu">
+                    <div class="menu-head">
+                        <div class="circle-img">
+                            <img class="user" src="./user.png" alt="">
+                        </div>
+                        <div class="menu-name">
+                            <h1 id="user-name" class="menu-title">Ism va Familya</h1>
+                            <p>Talaba</p>
+                        </div>
+                    </div>
+                    <div class="menu-date">
+                        <p id="time"></p>
+                        <div class="date">
+                            <img src="./calendar.svg" alt="">
+                            <p id="year"></p>
+                        </div>
+                    </div>
+                    <a class="href" href="">
+                        <div class="menu-item green">
+                            <div class="icon-con">
+                                <img src="./Category.svg" alt="">
+                            </div>
+                            <span>Bosh sahifa</span>
+                        </div>
+                    </a>
+                    <a class="href" href="">
+                        <div class="menu-item">
+                            <div class="icon-con">
+                                <img src="./Frame 155.svg" alt="">
+                            </div>
+                            <span>Rejalar</span>
+                        </div>
+                    </a>
+                    <a class="href" href="">
+                        <div class="menu-item">
+                            <div class="icon-con">
+                                <img src="./Frame 155 (1).svg" alt="">
+                            </div>
+                            <span>Ma’naviy kutubxona</span>
+                        </div>
+                    </a>
+                    <a class="href" href="">
+                        <div class="menu-item">
+                            <div class="icon-con">
+                                <img src="./Frame 155 (2).svg" alt="">
+                            </div>
+                            <span>Hikmatli so’zlar</span>
+                        </div>
+                    </a>
+                    <a class="href" href="">
+                        <div class="menu-item">
+                            <div class="icon-con">
+                                <img src="./Frame 155 (3).svg" alt="">
+                            </div>
+                            <span>Ehson</span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="asosiy">
+                    <div class="card1">
+                        <h1>Assalomu alekum</h1>
+                        <img src="./realistic-ramadan-crescent-moon-and-gold-lantern-clip-art-free-png 1.svg" alt="">
+                        <h1>Ramazon muborak!!!</h1>
+                    </div>
+                    <div class="card-con">
+                        <div class="card2">
+                            <div class="sarlavha">
+                                <h2>Kun hikmati</h2>
+                                <img src="./png-clipart-logo-book-book-blue-angle-thumbnail-removebg-preview 1.svg"
+                                    alt="">
+                            </div>
+                            <hr>
+                            <h2 class="plan"></h2>
+                            <p class="plan-text"></p>
+                            <div class="btns">
+                                <button id="oldingi-btn">Oldingi</button>
+                                <button id="keyingi-btn">Keyingi</button>
+                            </div>
+                        </div>
+                        <div class="card3">
+                            <div class="sarlavha2">
+                                <h2>Bugun qilinishi kerak bo’lgan ishlar</h2>
+                            </div>
+                            <hr>
+                            <div class="orovchi">
+                                <ul class="list">
+                                    <li id="reja-item1">Yaxshilik</li>
+                                    <li id="reja-item2">Ota-onaga yordam</li>
+                                    <li id="reja-item3">Kitob o'qish</li>
+                                </ul>
+                                <div class="btn-con">
+                                    <button id="reja-btn1">Kutilmoqda</button>
+                                    <button id="reja-btn2">Kutilmoqda</button>
+                                    <button id="reja-btn3">Kutilmoqda</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-con">
+                        <div class="modal">
+                            <h1 id="day"></h1>
+                            <h1 class="know-time"></h1>
+                            <p class="exit">+</p>
+                            <div class="modal-grid"></div>
+                        </div>
+                    </div>
+                    <div class="namoz-vaqtlari">
+                        <div class="vaqt">
+                            <h3>Bomdod</h3>
+                            <h3 id="bomdod">05:48</h3>
+                        </div>
+                        <div class="vaqt">
+                            <h3>Peshin</h3>
+                            <h3 id="peshin">12:38</h3>
+                        </div>
+                        <div class="vaqt">
+                            <h3>Asir</h3>
+                            <h3 id="asir">16:23</h3>
+                        </div>
+                        <div class="vaqt">
+                            <h3>Shom</h3>
+                            <h3 id="shom">18:11</h3>
+                        </div>
+                        <div class="vaqt">
+                            <h3>Xufton</h3>
+                            <h3 id="xufton">19:22</h3>
+                        </div>
+                    </div>
+                    <div class="malumot">
+                        <div class="saharlik">
+                            <div class="saharlik-left">
+                                <img src="./lamp 1.svg" alt="">
+                            </div>
+                            <div class="saharlik-right">
+                                <div class="vaqtlar">
+                                    <h2>Saharlik</h2>
+                                    <h3>06:00</h3>
+                                </div>
+                                <hr>
+                                <div class="vaqtlar">
+                                    <h2>Iftorlik</h2>
+                                    <h3>18:00</h3>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="saharlik">
+                            <div class="saharlik-left">
+                                <img src="./book 1.svg" alt="">
+                            </div>
+                            <div class="saharlik-right">
+                                <h2>Kitoblar soni</h2>
+                                <h3>7ta</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="malumot2">
+                        <div class="saharlik">
+                            <div class="saharlik-left">
+                                <img src="./progress 1.svg" alt="">
+                            </div>
+                            <div class="saharlik-right">
+                                <h3>Qolgan kunla</h3>
+                                <h3 id="qolgan-kun">26 Kun</h3>
+                            </div>
+                        </div>
+                        <div class="duolar">
+                            <h4>Og'iz ochish duosi</h4>
+                            <p>Allohumma laka sumtu va bika  amantu va ‘alayka tavakkaltu va ‘ala rizqika aftartu.</p>
+                            <hr>
+                            <h4>Og'iz ochish duosi</h4>
+                            <p>Allohumma laka sumtu va bika amantu va ‘alayka tavakkaltu va ‘ala rizqika aftartu.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>

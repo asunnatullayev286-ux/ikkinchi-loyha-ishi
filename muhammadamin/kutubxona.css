@@ -1,0 +1,302 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Skranji", system-ui;
+}
+
+body {
+    margin: 0;
+    background-image: url("./bg.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    height: 100vh;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0px;
+}
+
+.logo {
+    width: 60px;
+}
+
+.soat {
+    width: 40px;
+}
+
+.grid .container {
+    display: grid;
+    grid-template-columns: 3fr 9fr;
+    grid-template-rows: 600px;
+    gap: 30px;
+}
+
+.menu {
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+    padding: 20px;
+    color: white;
+}
+
+.menu-head {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.menu-title {
+    font-size: 20px;
+}
+
+.menu-date {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 20px 0px 20px;
+    color: white;
+}
+
+.date {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.circle-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.title {
+    color: white;
+}
+
+.user {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.menu-item {
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    display: flex;    
+    align-items: center;
+    padding: 10px 10px;
+    gap: 10px;
+    border-radius: 10px;
+    margin: 10px 0px;
+}
+.menu-item2{
+    background-color: #027111;
+    display: flex;    
+    align-items: center;
+    padding: 10px 10px;
+    gap: 10px;
+    border-radius: 10px;
+    margin: 10px 0px;
+}
+
+
+.icon-con {
+    background-color: green;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8px;
+    border-radius: 10px;
+}
+
+.asosiy {
+    /* background-color: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        border:2px solid rgba(255, 255, 255, 0.3); */
+    border-radius: 15px;
+    overflow: scroll;
+    scrollbar-width: none;
+    padding: 10px 20px;
+    height: 600px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: space-between;
+
+}
+
+.asosiy-header {
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    height: 100px;
+}
+
+.asosiy-title {
+    color: white;
+
+}
+
+.asosiy-btn {
+    width: 155px;
+    height: 38px;
+    border: none;
+    border-radius: 10px;
+    background-color: #00FF20;
+    color: white;
+}
+
+.select {
+    width: 250px;
+    height: 38px;
+    border: none;
+    border-radius: 10px;
+    background-color: #82FE86;
+    color: white;
+    outline: none;
+    padding: 0px 20px;
+}
+
+
+.asosiy-div {
+    gap: 20px;
+    display: flex;
+
+    flex-direction: column;
+}
+
+.btn-con {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    width: 300px;
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    position: relative;
+}
+
+.card-title {
+    font-size: 18px;
+
+}
+
+.card-matn {
+    font-size: 15px;
+
+
+}
+
+.card-btn {
+    width: 71px;
+    height: 28px;
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    color: white;
+    border-radius: 30px;
+    position: absolute;
+    bottom: 10px;
+    right: 15px;
+}
+
+.img-card {
+    width: 300px;
+    height: 250px;
+}
+
+.card-rasm {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card-foot {
+    padding: 20px 10px 30px;
+}
+
+.modal-con {
+    position: fixed;
+    top: 0;
+    position: absolute;
+    z-index: 111;
+    width: 100%;
+    left: 0;
+    height: 100%;
+    background-color: #0000009a;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.menu-item:hover{
+    background-color: #027111;
+}   
+
+.modal {
+    position: relative;
+    width: 1200px;
+    padding: 50px;
+    height: 600px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    background-color: green;
+    color: #fff;
+    border-radius: 10px;
+    overflow: scroll;
+    scrollbar-width: none;
+}
+
+.know-time {
+    font-size: 150px;
+    font-family: Arial, Helvetica, sans-serif;
+    transform: translateX(220px);
+}
+
+.modal-grid {
+    display: grid;
+    grid-template-columns: repeat((auto-fill, minmax(250px, 1fr)));
+    row-gap: 40px;
+    column-gap: 20px;
+
+}
+
+.exit {
+    position: absolute;
+    right: 20px;
+    font-size: 35px;
+    cursor: pointer;
+    transform: rotate(45deg);
+    top: 20px;
+
+
+}

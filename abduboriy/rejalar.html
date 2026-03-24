@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barakali Ramazon</title>
+    <link rel="stylesheet" href="/rejalar.css">
+    <!-- Google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Skranji:wght@400;700&display=swap" rel="stylesheet">
+    <!-- icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <img class="logo" src="./oy.png" alt="">
+            <h1 class="h1">Barakali Ramazon</h1>
+            <img class="soat" src="./time 1.svg" alt="">
+        </div>
+        <div class="soat-con">
+            <div class="time">
+                <h1 class="know-time"></h1>
+                <p class="exit">+</p>
+                <div class="soat-grid"></div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="grid">
+            <div class="container">
+                <div class="menu">
+                    <div class="menu-head">
+                        <div class="circle-img">
+                            <img class="user" src="./user.png" alt="">
+                        </div>
+                        <div class="menu-name">
+                            <h1 class="menu-title">Ism va Familya</h1>
+                            <p>Talaba</p>
+                        </div>
+                    </div>
+                    <div class="clock-container">
+                        <div id="clock"></div>
+                        <div id="date"></div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="icon-con">
+                            <img src="./Category.svg" alt="">
+                        </div>
+                        <span>Bosh sahifa</span>
+                    </div>
+                    <div class="menu-item green">
+                        <div class="icon-con">
+                            <i class="fa-regular fa-circle-user"></i>
+                        </div>
+                        <span>Rejalar</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="icon-con">
+                            <img src="./Category.svg" alt="">
+                        </div>
+                        <span>Ma’naviy kutubxona</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="icon-con">
+                            <img src="./Category.svg" alt="">
+                        </div>
+                        <span>Hikmatli so’zlar</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="icon-con">
+                            <img src="./Category.svg" alt="">
+                        </div>
+                        <span>Ehson</span>
+                    </div>
+                </div>
+                <div class="asosiy">
+                    <div class="up">
+                        <h1>Rejalar</h1>
+                        <img width="68px" src="/aafbe29d001829ea99f873fec408fa9731bc3857.png" alt="">
+                        <button class="open-btn">Reja qo’shish</button>
+                    </div>
+                    <div class="btns">
+                        <button id="all">Hammasi</button>
+                        <button id="finished">Bajarilgan</button>
+                        <button id="unfinished">Bajarilmagan</button>
+                    </div>
+                    <ul id="list"></ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="modal-con">
+        <div class="modal">
+            <button id="close-btn">+</button>
+            <div class="card">
+                <h1>Reja Qo'shing</h1>
+                <div class="input">
+                    <input id="input" type="text" placeholder="O'z rejangizni qo'shing...">
+                    <button id="addButton">
+                        +
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <template id="template">
+        <li class="item">
+            <span class="matn">Salom</span>
+            <button class="deleteBtn">
+                <i id="check" class="fa-solid fa-check"></i>
+                <i id="trash" class="fa-solid fa-trash"></i>
+            </button>
+        </li>
+    </template>
+    
+    </div>
+    </div>
+
+
+    <script src="/rejalar.js"></script>
+</body>
+
+</html>

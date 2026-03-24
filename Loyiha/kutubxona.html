@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barakali Ramazon</title>
+    <link rel="stylesheet" href="kutubxona.css">
+    <!-- Google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Skranji:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <img class="logo" src="./oy.png" alt="">
+            <h1 class="title">Barakali Ramazon</h1>
+            <img id="soat" class="soat" src="./time 1.svg" alt="">
+        </div>
+    </header>
+    <main>
+        <section class="grid">
+            <div class="container">
+                <div class="menu">
+                    <div class="menu-head">
+                        <div class="circle-img">
+                            <img class="user" src="./user.png" alt="">
+                        </div>
+                        <div class="menu-name">
+                            <h1 class="menu-title">Ism va Familya</h1>
+                            <p>Talaba</p>
+                        </div>
+                    </div>
+                    <div class="menu-date">
+                        <p id="time"></p>
+                        <div class="date">
+                            <img src="./calendar.svg" alt="">
+                            <p id="year"></p>
+                        </div>
+                    </div>
+                    <a class="menu-link" href="./index.html">
+                        <div class="menu-item">
+                            <div class="icon-con">
+                                <img src="./Category.svg" alt="">
+                            </div>
+                            <span>Bosh sahifa</span>
+                        </div>
+                    </a>
+                    <a class="menu-link" href="./rejalar.html">
+                        <div class="menu-item">
+                            <div class="icon-con">
+                                <img src="./profile-circle.svg" alt="">
+                            </div>
+                            <span>Rejalar</span>
+                        </div>
+                    </a>
+                    <a class="menu-link" href="./kutubxona.html">
+                        <div class="menu-item2">
+                            <div class="icon-con">
+                                <img src="./Essential.svg" alt="">
+                            </div>
+                            <span>Ma'naviy kutubxona</span>
+                        </div>
+                    </a>
+                    <a class="menu-link" href="./Hikmatlar.html">
+                        <div class="menu-item">
+                            <div class="icon-con">
+                                <img src="./Business.svg" alt="">
+                            </div>
+                            <span>Hikmatli so'zlar</span>
+                        </div>
+                    </a>
+                    <div class="menu-item">
+                        <div class="icon-con">
+                            <img src="./Content, Edit.svg   " alt="">
+                        </div>
+                        <span>Ehson</span>
+                    </div>
+                </div>
+
+                <div class="asosiy-div">
+                    <div class="asosiy-header">
+                        <h1 class="asosiy-title">Kutubxona</h1>
+                        <img class="asosiy-img" src="./ikkinchioy.svg" alt="">
+
+                    </div>
+                    <div class="btn-con">
+                        <select onchange="Tartiblash(value)" class="select" id="">
+                            <option value="All">Betlarni o'sish bo'yicha saralang</option>
+                            <option value="usish">O'sish tartibi</option>
+                            <option value="kamayish">Kamayish tartibi</option>
+                        </select>
+                        <select onchange="alifbo(value)" class="select" id="">
+                            <option value="az">Alifbo bo'yicha(A-Z)</option>
+                            <option value="za">Alifbo boyicha(Z-A)</option>
+                        </select>
+                    </div>
+                    <div class="asosiy">
+                        <template id="temp">
+                            <div class="card">
+                                <div class="img-card">
+                                    <img id="rasm" class="card-rasm" src="./kitob.png" alt="">
+                                </div>
+                                <div class="card-foot">
+                                    <h1 id="title" class="card-title">Shayx Muhammad Sodiq Muhammad Yusuf</h1>
+                                    <p id="text" class="card-matn">Ro'zaning hikmatlari va ma'naviy foydalari haqida eng
+                                        mukammal qo'llanma.</p>
+                                    <button id="but" class="card-btn">160 bet</button>
+                                </div>
+                            </div>
+
+                        </template>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-con">
+                <div class="modal">
+                    <h1 id="modal-day"></h1>
+                    <h1 class="know-time"></h1>
+                    <p class="exit">+</p>
+                    <div class="modal-grid"></div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+    <script src="./kutubxona.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,414 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Skranji", system-ui;
+}
+
+body {
+    margin: 0;
+    background-image: url("./bg.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    height: 100vh;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0px;
+}
+
+.h1 {
+    color: white;
+}
+
+.logo {
+    width: 60px;
+}
+
+.soat {
+    width: 40px;
+}
+
+.grid {
+    min-height: 80vh;
+}
+
+.grid .container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    width: 100%;
+    height: 100%;
+}
+
+/*  */
+
+.know-time {
+    font-size: 150px;
+}
+
+.exit {
+    position: absolute;
+    right: 50px;
+    font-size: 50px;
+    cursor: pointer;
+    transform: rotate(45deg);
+    top: 20px;
+}
+
+.soat-con {
+    position: fixed;
+    top: 0;
+    position: absolute;
+    width: 100%;
+    z-index: 2;
+    left: 0;
+    height: 100%;
+    background-color: #0000009a;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.time {
+    position: relative;
+    width: 1200px;
+    padding: 50px;
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: green;
+    color: #fff;
+    border-radius: 10px;
+    overflow-y: scroll;
+    scrollbar-width: none;
+}
+
+/*  */
+
+.menu {
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+    padding: 20px;
+    color: white;
+    height: 80vh;
+    overflow-y: auto;
+}
+
+.menu-head {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.menu-title {
+    font-size: 20px;
+}
+
+
+
+.menu-date {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 20px 0px 20px;
+    color: white;
+}
+
+.date {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.circle-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.user {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.fa-circle-user {
+    font-size: 24px;
+}
+
+.menu-item {
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    display: flex;
+    align-items: center;
+    padding: 10px 10px;
+    gap: 10px;
+    border-radius: 10px;
+    margin: 10px 0px;
+}
+
+.menu-item:hover {
+    background-color: green;
+}
+
+.icon-con {
+    background-color: green;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8px;
+    border-radius: 10px;
+}
+
+.asosiy {
+    justify-content: flex-end;
+    width: 75%;
+    display: flex;
+    gap: 30px;
+    flex-direction: column;
+    height: 100%;
+    overflow-y: scroll;
+    scrollbar-width: none;
+}
+
+.up {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+    padding: 20px 40px;
+}
+
+.up h1 {
+    color: white;
+}
+
+.open-btn {
+    padding: 10px 50px;
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 10px;
+}
+
+.green {
+    background-color: green;
+}
+
+.card {
+    width: 100%;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 80px;
+    padding: 0px 40px;
+    position: relative;
+}
+
+.card h1 {
+    color: white;
+}
+
+#input {
+    width: 80%;
+    background-color: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(8px);
+    border: 2px solid rgba(255, 255, 255, 0.18);
+    padding: 5px 10px;
+    outline: none;
+    height: 50px;
+    border-radius: 10px;
+    color: rgba(255, 255, 255, 0.669);
+    font-size: 20px;
+}
+
+#addButton {
+    background-color: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(8px);
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    border: 2px solid rgba(255, 255, 255, 0.18);
+    font-size: 40px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.clock-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+}
+
+#list {
+    width: 100%;
+    padding: 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border-radius: 10px;
+    overflow-y: scroll;
+    scrollbar-width: none;
+    height: 385px;
+}
+
+.item {
+    background-color: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(8px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 60px;
+    border-radius: 10px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.matn {
+    font-size: 25px;
+    color: rgba(255, 255, 255, 0.732);
+}
+
+.deleteBtn {
+    background-color: transparent;
+    border: none;
+    width: 50px;
+    height: 50px;
+    padding: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+#trash {
+    font-size: 25px;
+    color: white;
+}
+
+.active {
+    background-color: red;
+}
+
+.modal-con {
+    position: fixed;
+    top: 0;
+    background-color: rgba(0, 0, 0, 0.525);
+    height: 100%;
+    width: 100%;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 0px;
+}
+
+.modal {
+    background-color: rgba(255, 255, 255, 0.18);
+    border: 2px solid rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(8px);
+    /* height: 50%; */
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    border-radius: 20px;
+    padding: 55px 0px;
+}
+
+#close-btn {
+    background-color: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(8px);
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    border: 2px solid rgba(255, 255, 255, 0.18);
+    font-size: 50px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: rotate(45deg);
+    position: absolute;
+    right: 40px;
+    text-align: center;
+    top: 35px;
+}
+
+#list {
+    display: flex;
+    flex-direction: column;
+    border: 2px solid rgba(255, 255, 255, 0.18);
+    background-color: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(8px);
+    list-style: none;
+    padding: 20px 20px;
+
+}
+
+.input {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.btns {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.btns button {
+    padding: 10px 40px;
+    background-color: green;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    transition: .5s;
+    border: 2px solid transparent;
+}
+
+#check {
+    font-size: 25px;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    border-radius: 50%;
+    justify-content: center;
+    padding: 20px;
+    margin: 0;
+    color: white;
+    background-color: green;
+}
